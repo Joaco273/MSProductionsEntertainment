@@ -3,364 +3,413 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MSProductions | High-Impact Sound, DJ & Event Production</title>
-  <meta name="description" content="Elite event entertainment, concert PA sound, club DJing, moving head lighting, and live musicians across the North East & DMV area.">
-  <link rel="stylesheet" href="styles.css">
+  <title>MSProductions | Website Under Construction</title>
+  <meta name="description" content="MSProductions Entertainment — Our website is currently under construction. Book or inquire now at msproductionsoficial@gmail.com.">
   <link rel="icon" type="image/png" href="assets/logoMS.png">
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 100%;
+      min-height: 100vh;
+      background-color: #0b0b0b;
+      color: #ffffff;
+      font-family: 'Helvetica', 'Helvetica Neue', Arial, sans-serif;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2.5rem 1.25rem;
+      background-image:
+        radial-gradient(circle at 50% 18%, rgba(220, 38, 38, 0.12), transparent 52%),
+        radial-gradient(circle at 75% 75%, rgba(245, 158, 11, 0.08), transparent 45%);
+    }
+
+    .uc-wrapper {
+      width: 100%;
+      max-width: 680px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 1.5rem;
+    }
+
+    /* Prominent Top Logo */
+    .uc-logo-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 0.25rem;
+    }
+
+    .logo-img {
+      height: 76px;
+      width: auto;
+      max-width: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .logo-fallback {
+      display: none;
+      font-weight: 800;
+      font-size: 1.75rem;
+      letter-spacing: -0.03em;
+      color: #ffffff;
+    }
+
+    .logo-fallback .accent-text {
+      color: #dc2626;
+    }
+
+    /* Status Pill */
+    .uc-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.4rem 0.95rem;
+      border-radius: 999px;
+      background-color: rgba(245, 158, 11, 0.12);
+      border: 1px solid rgba(245, 158, 11, 0.4);
+      color: #f59e0b;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .uc-badge-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: #f59e0b;
+      animation: dotPulse 1.2s ease-in-out infinite;
+    }
+
+    /* Custom SVG Stage */
+    .uc-stage {
+      width: 100%;
+      max-width: 440px;
+      padding: 0.5rem 0;
+    }
+
+    .uc-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      overflow: visible;
+    }
+
+    /* Typography */
+    .uc-title {
+      font-family: 'Helvetica', 'Helvetica Neue', Arial, sans-serif;
+      font-size: clamp(2rem, 5.2vw, 3.1rem);
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      color: #ffffff;
+    }
+
+    .uc-subtext {
+      max-width: 560px;
+      font-size: clamp(0.98rem, 2.3vw, 1.1rem);
+      line-height: 1.65;
+      color: #d4d4d8;
+    }
+
+    /* CTA & Contact Info */
+    .uc-cta-group {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.9rem;
+      margin-top: 0.35rem;
+    }
+
+    .uc-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 50px;
+      padding: 0.9rem 2.1rem;
+      border-radius: 8px;
+      background-color: #dc2626;
+      color: #ffffff;
+      font-family: 'Helvetica', 'Helvetica Neue', Arial, sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      text-decoration: none;
+      box-shadow: 0 8px 24px rgba(220, 38, 38, 0.35);
+      transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .uc-btn:hover,
+    .uc-btn:focus-visible {
+      background-color: #b91c1c;
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(220, 38, 38, 0.48);
+      outline: none;
+    }
+
+    .uc-email-link {
+      color: #f59e0b;
+      font-size: 0.98rem;
+      font-weight: 600;
+      text-decoration: none;
+      letter-spacing: 0.01em;
+      transition: color 0.2s ease;
+    }
+
+    .uc-email-link:hover {
+      color: #fbbf24;
+      text-decoration: underline;
+    }
+
+    /* SVG Animations */
+    @keyframes dotPulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.35; transform: scale(0.8); }
+    }
+
+    @keyframes workerBob {
+      0%, 100% { transform: translateY(0); }
+      40% { transform: translateY(3px); }
+      70% { transform: translateY(-2px); }
+    }
+
+    @keyframes shovelDig {
+      0%   { transform: rotate(-8deg); }
+      35%  { transform: rotate(22deg); }
+      55%  { transform: rotate(24deg); }
+      82%  { transform: rotate(-18deg); }
+      100% { transform: rotate(-8deg); }
+    }
+
+    @keyframes clodTossA {
+      0%, 55% { opacity: 0; transform: translate(0, 0) scale(0.6); }
+      65%     { opacity: 1; transform: translate(12px, -24px) scale(1); }
+      88%     { opacity: 0.9; transform: translate(34px, -36px) scale(0.85); }
+      100%    { opacity: 0; transform: translate(48px, -12px) scale(0.3); }
+    }
+
+    @keyframes clodTossB {
+      0%, 58% { opacity: 0; transform: translate(0, 0) scale(0.5); }
+      70%     { opacity: 1; transform: translate(18px, -32px) scale(1.05); }
+      90%     { opacity: 0.85; transform: translate(42px, -42px) scale(0.75); }
+      100%    { opacity: 0; transform: translate(58px, -18px) scale(0.2); }
+    }
+
+    @keyframes sparkPop {
+      0%, 56% { opacity: 0; transform: translate(0, 0) scale(0.3) rotate(0deg); }
+      68%     { opacity: 1; transform: translate(6px, -22px) scale(1.1) rotate(25deg); }
+      92%     { opacity: 0; transform: translate(24px, -44px) scale(0.4) rotate(60deg); }
+      100%    { opacity: 0; transform: translate(24px, -44px) scale(0.2); }
+    }
+
+    @keyframes beaconFlash {
+      0%, 100% { opacity: 0.25; transform: scale(0.85); }
+      45%, 55% { opacity: 1; transform: scale(1.28); }
+    }
+
+    @keyframes beaconBulb {
+      0%, 100% { fill: #b45309; }
+      45%, 55% { fill: #fde047; }
+    }
+
+    @keyframes wavePulse {
+      0%, 100% { opacity: 0.25; }
+      50%      { opacity: 1; }
+    }
+
+    .anim-worker {
+      animation: workerBob 1.8s ease-in-out infinite;
+      transform-origin: 135px 175px;
+    }
+
+    .anim-shovel {
+      animation: shovelDig 1.8s ease-in-out infinite;
+      transform-origin: 144px 124px;
+    }
+
+    .anim-clod-a {
+      animation: clodTossA 1.8s ease-out infinite;
+    }
+
+    .anim-clod-b {
+      animation: clodTossB 1.8s ease-out infinite;
+    }
+
+    .anim-spark {
+      animation: sparkPop 1.8s ease-out infinite;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+
+    .anim-beacon-glow {
+      animation: beaconFlash 1.1s ease-in-out infinite;
+      transform-origin: 326px 42px;
+    }
+
+    .anim-beacon-bulb {
+      animation: beaconBulb 1.1s ease-in-out infinite;
+    }
+
+    .anim-wave-1 {
+      animation: wavePulse 1.1s ease-in-out infinite;
+    }
+
+    .anim-wave-2 {
+      animation: wavePulse 1.1s ease-in-out 0.22s infinite;
+    }
+
+    @media (max-width: 480px) {
+      .logo-img {
+        height: 62px;
+      }
+      .uc-btn {
+        width: 100%;
+        max-width: 300px;
+      }
+    }
+  </style>
 </head>
 <body>
-
-  <!-- Global Header Navigation (Logo 56px-60px) -->
-  <header class="site-header">
-    <div class="container header-container">
-      <a href="index.html" class="logo-link">
-        <img src="assets/logoMS.png" alt="MSProductions Logo" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
-        <span style="display:none; font-weight:800; font-size: 1.35rem; letter-spacing:-0.03em;">MS<span class="accent-text">PRODUCTIONS</span></span>
-      </a>
-
-      <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-
-      <ul class="nav-menu" id="nav-menu">
-        <li class="nav-item has-dropdown">
-          <a href="#" class="nav-link">Services ▾</a>
-          <ul class="dropdown-menu">
-            <li><a href="weddings.html">Weddings</a></li>
-            <li><a href="corporate.html">Corporate Galas</a></li>
-            <li><a href="restaurants.html">Restaurants & Venues</a></li>
-            <li><a href="parties.html">Private Parties</a></li>
-          </ul>
-        </li>
-        <li class="nav-item"><a href="team.html" class="nav-link">Team</a></li>
-        <li class="nav-item"><a href="schedule.html" class="nav-link">Schedule a Meeting</a></li>
-        <li class="nav-item"><a href="quote.html" class="nav-link">Request a Quote</a></li>
-      </ul>
-
-      <div class="header-actions">
-        <a href="schedule.html" class="btn btn-outline">Schedule a Meeting</a>
-        <a href="quote.html" class="btn btn-primary">Request a Quote</a>
-      </div>
+  <main class="uc-wrapper">
+    <!-- Exact MSProductions Logo from preview.html -->
+    <div class="uc-logo-wrap">
+      <img src="assets/logoMS.png" alt="MSProductions Logo" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+      <span class="logo-fallback">MS<span class="accent-text">PRODUCTIONS</span></span>
     </div>
-  </header>
 
-  <main>
-    <!-- High-Fashion Centered Minimalist Hero Section -->
-    <section class="hero-editorial">
-      <div class="container">
-        <div class="hero-editorial-header">
-          <span class="hero-tagline">Serving the North East & DMV Area</span>
-          <h1 class="hero-title">High-Impact Sound, Lighting & <span class="highlight">Live Entertainment</span></h1>
-          <p class="hero-description">
-            Engineered for unforgettable atmospheres. We equip luxury weddings, corporate galas, premier restaurants, and private events with elite audio systems, open-format DJs, and live musicians.
-          </p>
-          <div class="hero-actions">
-            <a href="quote.html" class="btn btn-primary">Request a Quote</a>
-            <a href="schedule.html" class="btn btn-outline">Schedule a Consultation</a>
-          </div>
-        </div>
+    <div class="uc-badge">
+      <span class="uc-badge-dot" aria-hidden="true"></span>
+      <span>Backstage Setup in Progress</span>
+    </div>
 
-        <!-- Wide-Bleed Cinematic Media Container with Styled Placeholder -->
-        <div class="hero-wide-bleed">
-          <div class="asset-placeholder aspect-16-9">
-            <div class="placeholder-inner">
-              <span class="placeholder-badge">
-                <svg class="placeholder-icon" viewBox="0 0 24 24"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
-                Hero Visual Asset • 16:9 Cinematic Loop
-              </span>
-              <p class="placeholder-label">[PLACEHOLDER: 16:9 cinematic loop or high-resolution photo of packed dance floor under cold spark fountains and moving head beam lights]</p>
-              <span class="placeholder-meta">Concert Atmosphere • Cold Sparks & Beam Lighting</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+    <!-- Custom Inline SVG + CSS Animation -->
+    <div class="uc-stage" aria-hidden="true">
+      <svg class="uc-svg" viewBox="0 0 420 225" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cartoon stagehand wearing a hard hat and DJ headphones digging beside a flashing speaker roadwork sign">
+        <defs>
+          <radialGradient id="beaconGlowGrad" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#fde047" stop-opacity="0.95"/>
+            <stop offset="45%" stop-color="#f59e0b" stop-opacity="0.45"/>
+            <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
 
-    <!-- Asymmetrical Editorial Feature / Gallery Section -->
-    <section class="section section-alt">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-subtitle">Editorial Live Gallery</span>
-          <h2 class="section-title">Crowd Energy & Concert Engineering</h2>
-          <p class="section-desc">A curated balance of live musical artistry, precision bilingual MC hosting, and tour-spec audiovisual gear.</p>
-        </div>
+        <!-- Stage Floor & Hazard Bar -->
+        <rect x="20" y="192" width="380" height="8" rx="4" fill="#1f1f27"/>
+        <rect x="44" y="194" width="36" height="4" rx="2" fill="#f59e0b" opacity="0.65"/>
+        <rect x="104" y="194" width="36" height="4" rx="2" fill="#dc2626" opacity="0.65"/>
+        <rect x="164" y="194" width="36" height="4" rx="2" fill="#f59e0b" opacity="0.65"/>
+        <rect x="284" y="194" width="36" height="4" rx="2" fill="#f59e0b" opacity="0.65"/>
 
-        <div class="editorial-gallery-grid">
-          <!-- Column 1: Vertical 4:5 Vocalist & 1:1 Crowd Coordination -->
-          <div class="gallery-col-left">
-            <div class="editorial-gallery-card">
-              <div class="gallery-video-wrap aspect-4-5" data-video-wrap>
-                <video 
-                  class="gallery-video" 
-                  src="assets/Alberto_Singing.MP4" 
-                  autoplay 
-                  muted 
-                  loop 
-                  playsinline 
-                  preload="metadata"
-                ></video>
-                <div class="video-overlay-badge">
-                  <span class="badge-live-pulse"></span>
-                  Live Vocal Performance
-                </div>
-                <button class="video-audio-btn is-muted" aria-label="Unmute audio" type="button">
-                  <svg class="audio-icon-muted" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
-                    <line x1="23" y1="9" x2="17" y2="15"></line>
-                    <line x1="17" y1="9" x2="23" y2="15"></line>
-                  </svg>
-                  <svg class="audio-icon-unmuted" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
-                    <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
-                  </svg>
-                  <span class="audio-btn-label">Tap to unmute</span>
-                </button>
-              </div>
-              <div class="gallery-caption">
-                <span class="caption-eyebrow">Head Producer & Vocalist</span>
-                <div class="caption-title">Alberto José Live Vocal Showcase</div>
-                <p class="caption-desc">Concert-grade vocal performance setting an intimate, sophisticated ambiance during evening dinner courses.</p>
-              </div>
-            </div>
+        <!-- Dirt Mound -->
+        <path d="M168 192 Q196 164 226 192 Z" fill="#451a03"/>
+        <path d="M174 192 Q196 172 218 192 Z" fill="#78350f"/>
 
-            <div class="editorial-gallery-card">
-              <div class="gallery-video-wrap aspect-1-1" data-video-wrap>
-                <video 
-                  class="gallery-video" 
-                  src="assets/Pepe_Dancing.MP4" 
-                  autoplay 
-                  muted 
-                  loop 
-                  playsinline 
-                  preload="metadata"
-                ></video>
-                <div class="video-overlay-badge">
-                  <span class="badge-live-pulse"></span>
-                  Dance Floor Animation
-                </div>
-                <button class="video-audio-btn is-muted" aria-label="Unmute audio" type="button">
-                  <svg class="audio-icon-muted" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
-                    <line x1="23" y1="9" x2="17" y2="15"></line>
-                    <line x1="17" y1="9" x2="23" y2="15"></line>
-                  </svg>
-                  <svg class="audio-icon-unmuted" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
-                    <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
-                  </svg>
-                  <span class="audio-btn-label">Tap to unmute</span>
-                </button>
-              </div>
-              <div class="gallery-caption">
-                <span class="caption-eyebrow">Lead Host & Emcee</span>
-                <div class="caption-title">Pepe Flórez Interactive Crowd Animation</div>
-                <p class="caption-desc">Engaging milestone celebrations with commanding rhythm, bilingual transitions, and unforced dance floor momentum.</p>
-              </div>
-            </div>
-          </div>
+        <!-- Animated Dirt Clods & Sparks -->
+        <circle class="anim-clod-a" cx="192" cy="176" r="4.5" fill="#92400e"/>
+        <circle class="anim-clod-b" cx="198" cy="174" r="3.5" fill="#f59e0b"/>
+        <polygon class="anim-spark" points="195,172 197,177 202,179 197,181 195,186 193,181 188,179 193,177" fill="#dc2626"/>
 
-          <!-- Column 2: Wide 16:9 Rig & 3:2 Architectural Detail Shot -->
-          <div class="gallery-col-right">
-            <div class="editorial-gallery-card">
-              <div class="asset-placeholder aspect-16-9">
-                <div class="placeholder-inner">
-                  <span class="placeholder-badge">
-                    <svg class="placeholder-icon" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
-                    Tour Rig Showcase • 16:9 Landscape
-                  </span>
-                  <p class="placeholder-label">[PLACEHOLDER: Wide 16:9 photo of full DJ booth, 10'x7' LED video wall, and intelligent stage lighting]</p>
-                  <span class="placeholder-meta">LED Video Screen • Moving Head Beams</span>
-                </div>
-              </div>
-              <div class="gallery-caption">
-                <span class="caption-eyebrow">Audiovisual Staging</span>
-                <div class="caption-title">Turnkey Staging, Video Walls & Beam Rig</div>
-                <p class="caption-desc">10'x7' high-definition video backdrop, wireless moving head spotlights, and dedicated DMX lighting control.</p>
-              </div>
-            </div>
+        <!-- Stagehand / Construction Worker -->
+        <g class="anim-worker">
+          <!-- Legs & Boots -->
+          <rect x="122" y="152" width="11" height="34" rx="4" fill="#27272a"/>
+          <rect x="141" y="152" width="11" height="34" rx="4" fill="#27272a"/>
+          <rect x="119" y="182" width="17" height="10" rx="4" fill="#18181b" stroke="#f59e0b" stroke-width="1.5"/>
+          <rect x="140" y="182" width="17" height="10" rx="4" fill="#18181b" stroke="#f59e0b" stroke-width="1.5"/>
 
-            <div class="editorial-gallery-card">
-              <div class="asset-placeholder aspect-3-2">
-                <div class="placeholder-inner">
-                  <span class="placeholder-badge">
-                    <svg class="placeholder-icon" viewBox="0 0 24 24"><path d="M12 3v18"/><path d="m19 12-7 7-7-7"/></svg>
-                    Venue Ambiance • 3:2 Detail Shot
-                  </span>
-                  <p class="placeholder-label">[PLACEHOLDER: Detail shot of luxury table acoustics, wireless uplighting ambiance, and venue architecture]</p>
-                  <span class="placeholder-meta">Wireless Uplighting • Spatial Tuning</span>
-                </div>
-              </div>
-              <div class="gallery-caption">
-                <span class="caption-eyebrow">Ambiance Architecture</span>
-                <div class="caption-title">Wireless Perimeter Uplighting & Acoustics</div>
-                <p class="caption-desc">Tailored color temperature complementing architectural lines while multi-zone speakers preserve table conversation.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+          <!-- Torso & High-Vis Vest -->
+          <rect x="117" y="110" width="40" height="46" rx="10" fill="#dc2626"/>
+          <rect x="120" y="112" width="34" height="42" rx="7" fill="#18181b"/>
+          <rect x="120" y="128" width="34" height="5" fill="#f59e0b"/>
+          <rect x="120" y="139" width="34" height="5" fill="#f59e0b"/>
 
-    <!-- Clickable Event Services Grid -->
-    <section class="section">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-subtitle">Dedicated Production</span>
-          <h2 class="section-title">Select Your Event Category</h2>
-          <p class="section-desc">Explore tailored audio configurations, lighting designs, and custom timelines for your specific venue.</p>
-        </div>
+          <!-- Neck & Head -->
+          <rect x="131" y="102" width="12" height="10" rx="4" fill="#f3c6a5"/>
+          <circle cx="137" cy="86" r="19" fill="#f3c6a5"/>
 
-        <div class="services-grid">
-          <!-- Card 1: Weddings -->
-          <a href="weddings.html" class="service-card">
-            <div class="service-img-wrapper">
-              <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80" alt="Luxury Weddings" class="service-img" loading="lazy">
-            </div>
-            <div class="service-content">
-              <span class="service-eyebrow">Milestone Celebrations</span>
-              <div class="service-title">
-                <span>Weddings</span>
-                <span class="arrow">&rarr;</span>
-              </div>
-              <p class="service-desc">Immaculate ceremony audio, bilingual MCs, sparkler machines, and LED dance floors tailored for your milestone day.</p>
-            </div>
-          </a>
+          <!-- Eyes & Smile -->
+          <circle cx="132" cy="87" r="2.2" fill="#0b0b0b"/>
+          <circle cx="144" cy="87" r="2.2" fill="#0b0b0b"/>
+          <path d="M133 94 Q138 98 144 94" fill="none" stroke="#0b0b0b" stroke-width="2" stroke-linecap="round"/>
 
-          <!-- Card 2: Corporate Galas -->
-          <a href="corporate.html" class="service-card">
-            <div class="service-img-wrapper">
-              <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=80" alt="Corporate Galas" class="service-img" loading="lazy">
-            </div>
-            <div class="service-content">
-              <span class="service-eyebrow">Enterprise & Summits</span>
-              <div class="service-title">
-                <span>Corporate Galas</span>
-                <span class="arrow">&rarr;</span>
-              </div>
-              <p class="service-desc">Precision AV management, multi-zone speech reinforcement, corporate branding monograms, and gala entertainment.</p>
-            </div>
-          </a>
+          <!-- Over-Ear DJ Headphones -->
+          <path d="M117 85 C117 65, 157 65, 157 85" fill="none" stroke="#27272a" stroke-width="4.5" stroke-linecap="round"/>
+          <rect x="111" y="79" width="9" height="17" rx="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+          <rect x="154" y="79" width="9" height="17" rx="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
 
-          <!-- Card 3: Restaurants & Venues -->
-          <a href="restaurants.html" class="service-card">
-            <div class="service-img-wrapper">
-              <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=800&q=80" alt="Restaurants and Lounges" class="service-img" loading="lazy">
-            </div>
-            <div class="service-content">
-              <span class="service-eyebrow">Hospitality Residencies</span>
-              <div class="service-title">
-                <span>Restaurants & Venues</span>
-                <span class="arrow">&rarr;</span>
-              </div>
-              <p class="service-desc">Curated resident DJ programming, Latin Romantic dinner shows, EV speakers, and balanced lounge soundscapes.</p>
-            </div>
-          </a>
+          <!-- Yellow Hard Hat -->
+          <path d="M117 75 C117 57, 157 57, 157 75 Z" fill="#f59e0b"/>
+          <rect x="113" y="73" width="48" height="5" rx="2.5" fill="#fbbf24"/>
+          <rect x="133" y="59" width="8" height="14" rx="3" fill="#fde68a" opacity="0.7"/>
 
-          <!-- Card 4: Private Parties -->
-          <a href="parties.html" class="service-card">
-            <div class="service-img-wrapper">
-              <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=800&q=80" alt="Private Parties and Celebrations" class="service-img" loading="lazy">
-            </div>
-            <div class="service-content">
-              <span class="service-eyebrow">High-Impact Nightlife</span>
-              <div class="service-title">
-                <span>Private Parties</span>
-                <span class="arrow">&rarr;</span>
-              </div>
-              <p class="service-desc">Milestone birthdays, anniversaries, and high-energy nightlife atmospheres powered by club-spec audio and moving heads.</p>
-            </div>
-          </a>
-        </div>
-      </div>
-    </section>
+          <!-- Animated Arms + Shovel -->
+          <g class="anim-shovel">
+            <!-- Back Arm -->
+            <path d="M126 118 L148 134" stroke="#b91c1c" stroke-width="9" stroke-linecap="round"/>
+            <!-- Shovel Shaft -->
+            <line x1="138" y1="120" x2="188" y2="174" stroke="#d97706" stroke-width="5" stroke-linecap="round"/>
+            <!-- Shovel Handle Grip -->
+            <line x1="133" y1="125" x2="143" y2="115" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+            <!-- Shovel Blade -->
+            <path d="M181 168 L196 164 L204 185 Q193 191 183 183 Z" fill="#d4d4d8" stroke="#52525b" stroke-width="1.5"/>
+            <!-- Front Arm & Hand -->
+            <path d="M144 122 L162 146" stroke="#dc2626" stroke-width="9" stroke-linecap="round"/>
+            <circle cx="163" cy="147" r="5" fill="#f3c6a5"/>
+            <circle cx="148" cy="134" r="4.5" fill="#f3c6a5"/>
+          </g>
+        </g>
 
-    <!-- Overview Section (DJing, PA Sound, Stage Lighting, MC Animations, Live Musicians) -->
-    <section class="section section-alt">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-subtitle">Full-Scale Capabilities</span>
-          <h2 class="section-title">Engineered For Acoustic & Visual Impact</h2>
-          <p class="section-desc">Commercial-grade equipment and seasoned performance professionals supporting every phase of your event.</p>
-        </div>
+        <!-- Tilted Diamond Roadwork Construction Sign + Flashing Beacon -->
+        <g>
+          <!-- Sign Post & Weighted Base -->
+          <rect x="322" y="54" width="8" height="138" rx="3" fill="#52525b"/>
+          <rect x="298" y="186" width="56" height="8" rx="4" fill="#27272a" stroke="#52525b" stroke-width="1.5"/>
 
-        <div class="capabilities-grid">
-          <!-- 1. DJing -->
-          <div class="capability-card">
-            <div class="capability-icon">🎧</div>
-            <h3 class="capability-title">Open-Format DJing</h3>
-            <p class="capability-desc">Masterful track blending, seamless tempo transitions, and genre-spanning repertoire customized strictly to your preferences.</p>
-          </div>
+          <!-- Flashing Amber Warning Beacon on Top -->
+          <circle class="anim-beacon-glow" cx="326" cy="42" r="24" fill="url(#beaconGlowGrad)"/>
+          <rect x="319" y="48" width="14" height="7" rx="2" fill="#27272a"/>
+          <path class="anim-beacon-bulb" d="M321 48 L321 40 C321 36, 331 36, 331 40 L331 48 Z" fill="#f59e0b"/>
 
-          <!-- 2. PA Sound -->
-          <div class="capability-card">
-            <div class="capability-icon">🔊</div>
-            <h3 class="capability-title">Concert PA Sound</h3>
-            <p class="capability-desc">High-fidelity active line arrays, punchy subwoofers, and redundant digital wireless microphones calibrated for zero feedback.</p>
-          </div>
+          <!-- Tilted Diamond Sign -->
+          <g transform="translate(326, 112) rotate(-5)">
+            <rect x="-34" y="-34" width="68" height="68" rx="6" transform="rotate(45)" fill="#f59e0b" stroke="#0b0b0b" stroke-width="3"/>
+            <rect x="-28" y="-28" width="56" height="56" rx="4" transform="rotate(45)" fill="none" stroke="#0b0b0b" stroke-width="2.2"/>
 
-          <!-- 3. Stage Lighting -->
-          <div class="capability-card">
-            <div class="capability-icon">💡</div>
-            <h3 class="capability-title">Stage & FX Lighting</h3>
-            <p class="capability-desc">Wireless architectural uplighting, computer-synced moving heads, LED screens, cold spark machines, and low-lying fog.</p>
-          </div>
+            <!-- Speaker + Soundwave Icon -->
+            <polygon points="-16,-5 -8,-5 0,-12 0,12 -8,5 -16,5" fill="#0b0b0b"/>
+            <path class="anim-wave-1" d="M6,-6 Q12,0 6,6" fill="none" stroke="#0b0b0b" stroke-width="2.6" stroke-linecap="round"/>
+            <path class="anim-wave-2" d="M12,-11 Q20,0 12,11" fill="none" stroke="#dc2626" stroke-width="2.6" stroke-linecap="round"/>
+          </g>
+        </g>
+      </svg>
+    </div>
 
-          <!-- 4. MC Animations -->
-          <div class="capability-card">
-            <div class="capability-icon">🎤</div>
-            <h3 class="capability-title">MC & Event Animation</h3>
-            <p class="capability-desc">Polished bilingual hosts directing timeline cues, formal introductions, and energetic crowd engagement without being overbearing.</p>
-          </div>
+    <!-- Headline & Funny Apology -->
+    <h1 class="uc-title">Website Under Construction</h1>
+    <p class="uc-subtext">
+      Sorry for bothering you—our crew is currently backstage wiring up the lights, tuning the bass, and building out the rest of our site. The party is 100% ready, even if the webpage isn't!
+    </p>
 
-          <!-- 5. Live Musicians -->
-          <div class="capability-card">
-            <div class="capability-icon">🎷</div>
-            <h3 class="capability-title">Live Musicians</h3>
-            <p class="capability-desc">Live saxophonists, percussionists, vocalists, and Latin Romantic singer duos performing alongside live DJ sets.</p>
-          </div>
-        </div>
-      </div>
-    </section>
+    <!-- Crimson CTA & Email -->
+    <div class="uc-cta-group">
+      <a href="mailto:msproductionsoficial@gmail.com" class="uc-btn">Book or Inquire Now</a>
+      <a href="mailto:msproductionsoficial@gmail.com" class="uc-email-link">msproductionsoficial@gmail.com</a>
+    </div>
   </main>
-
-  <!-- Global Footer -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <h3>MSPRODUCTIONS</h3>
-          <span class="region-tag">Serving the North East & DMV Area</span>
-          <p>Providing concert-level audio engineering, dynamic lighting, and bespoke performance entertainment throughout the North East & DMV regions.</p>
-          <p style="margin-top: 0.75rem; font-size: 0.85rem; color: #71717a;">msproductionsentertainment.com / msproductionsofficial.com</p>
-        </div>
-        <div class="footer-col">
-          <h4>Services</h4>
-          <ul class="footer-links">
-            <li><a href="weddings.html">Weddings</a></li>
-            <li><a href="corporate.html">Corporate Galas</a></li>
-            <li><a href="restaurants.html">Restaurants & Lounges</a></li>
-            <li><a href="parties.html">Private Parties</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>Connect</h4>
-          <ul class="footer-links">
-            <li><a href="team.html">Our Team</a></li>
-            <li><a href="schedule.html">Schedule a Meeting</a></li>
-            <li><a href="quote.html">Request a Quote</a></li>
-            <li><a href="mailto:msproductionsoficial@gmail.com">msproductionsoficial@gmail.com</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p>&copy; <span id="current-year"></span> MSProductions Entertainment. All rights reserved. Serving the North East & DMV Area.</p>
-        <p>Hosted on GitHub Pages.</p>
-      </div>
-    </div>
-  </footer>
-
-  <script src="main.js"></script>
 </body>
 </html>
